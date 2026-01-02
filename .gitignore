@@ -1,0 +1,15 @@
+# binaries
+*.exe
+*.out
+*.o
+
+# graphviz output
+*.png
+*.pdf
+
+# editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
